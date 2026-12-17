@@ -1,0 +1,6 @@
+• Dues now speaks 7 languages: English, Spanish, French, German, Portuguese, Arabic and Hindi. Change it any time in Settings
+• Dues now tells you if something didn't save, instead of failing silently
+• Amounts typed with a comma (like 12,50) now save correctly
+• Income entries can be edited and deleted again: tap an entry, or touch and hold it
+• A clearer Premium page, and a Tell a Friend option in Settings
+• Bug fixes and speed improvements

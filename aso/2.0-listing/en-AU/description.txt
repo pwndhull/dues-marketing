@@ -1,0 +1,48 @@
+Never miss a due date again.
+
+Dues keeps every bill in one place and reminds you before each one is due, so late fees and "I forgot" stop happening. Add a bill in seconds, by typing or by voice, and Dues takes care of the reminders.
+
+REMINDERS BEFORE EVERY BILL
+• Pick how many days ahead and what time of day
+• See upcoming, overdue and paid bills at a glance
+• Mark a bill paid with one tap
+
+RECURRING BILLS, HANDLED
+• Weekly, fortnightly, monthly or yearly
+• Mark this month paid and next month's bill is ready
+
+ADD BILLS BY VOICE
+Say "Electricity bill, 120 dollars, due next Friday" and Dues fills in the amount, due date and category. You check the details before saving.
+
+SPLIT BILLS AND SHARE A HOUSEHOLD
+• Split a bill with friends, flatmates or family
+• Family Plan (separate subscription): share bills with up to 5 other people in your household, and everyone sees updates in real time
+
+WIDGETS AND QUICK ACTIONS
+• Upcoming bills on your Home Screen and Lock Screen
+• Add a bill from the widget, Siri or Control Center (iOS 18 and later)
+
+ORGANISED YOUR WAY
+• Categories: Utilities, Housing, Food, Transportation, Healthcare, Entertainment, Lifestyle, Tech and Other
+• 20 currencies, including AUD, NZD, USD, GBP and EUR
+• Use the app in English, Spanish, French, German, Portuguese, Arabic or Hindi
+• Search, filter, sort and archive
+• Track your income alongside your bills
+• Dark mode
+
+DUES PREMIUM
+• Unlimited active and archived bills (free: up to 5 active)
+• Spending insights by category and month
+• Export your bills as CSV, JSON or PDF
+• AI assistant: ask about your bills. Runs privately on your iPhone, on devices with Apple Intelligence
+Monthly or yearly subscription, with a free trial for new subscribers.
+
+PRIVATE BY DESIGN
+• No bank login, ever: you add your bills, and nothing is read from your accounts
+• No ads. We never sell your data
+
+Questions or ideas? Settings → Contact Support. Every message is read.
+
+Subscription: Dues Premium renews automatically unless cancelled at least 24 hours before the end of the current period. Payment is charged to your Apple ID account. Manage or cancel in your App Store account settings.
+Privacy Policy: https://kisha1206.github.io/Dues-app/privacy/
+Terms of Use: https://kisha1206.github.io/Dues-app/terms/

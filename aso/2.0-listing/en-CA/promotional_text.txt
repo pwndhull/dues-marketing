@@ -1,0 +1,1 @@
+New in 2.0: Dues in English or French, and it now tells you if something didn't save. Add hydro, rent and phone once, in C$, and get a reminder before every due date.

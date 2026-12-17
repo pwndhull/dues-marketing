@@ -1,0 +1,48 @@
+Verpasse nie wieder eine Fälligkeit.
+
+Dues sammelt alle deine Rechnungen an einem Ort und erinnert dich vor jeder Fälligkeit. So gibt es keine Mahngebühren und kein „Hab ich vergessen“ mehr. Füge eine Rechnung in Sekunden hinzu, per Tastatur oder per Sprache, und Dues kümmert sich um die Erinnerungen.
+
+ERINNERUNGEN VOR JEDER RECHNUNG
+• Wähle, wie viele Tage vorher und zu welcher Uhrzeit
+• Anstehende, überfällige und bezahlte Rechnungen auf einen Blick
+• Markiere eine Rechnung mit einem Tipp als bezahlt
+
+WIEDERKEHRENDE RECHNUNGEN, ERLEDIGT
+• Wöchentlich, alle zwei Wochen, monatlich oder jährlich
+• Markiere diesen Monat als bezahlt, und die Rechnung für den nächsten Monat steht bereit
+
+RECHNUNGEN PER SPRACHE
+Sprich eine Rechnung ein, zum Beispiel „Strom, 120 Euro“, und Dues übernimmt den Betrag. Name, Datum und Kategorie prüfst du vor dem Speichern.
+
+RECHNUNGEN TEILEN, HAUSHALT TEILEN
+• Teile eine Rechnung mit Freunden, der WG oder der Familie
+• Familienplan (eigenes Abo): Teile Rechnungen mit bis zu 5 Personen in deinem Haushalt, und alle sehen Änderungen in Echtzeit
+
+WIDGETS UND SCHNELLAKTIONEN
+• Anstehende Rechnungen auf dem Home- und Sperrbildschirm
+• Rechnung hinzufügen über das Widget, Siri oder das Kontrollzentrum (ab iOS 18)
+
+ORGANISIERT, WIE DU WILLST
+• Kategorien: Versorgung, Wohnen, Essen, Verkehr, Gesundheit, Unterhaltung, Lifestyle, Technik und Sonstiges
+• 20 Währungen
+• Die App auf Deutsch, Englisch, Spanisch, Französisch, Portugiesisch, Arabisch oder Hindi
+• Suchen, filtern, sortieren und archivieren
+• Behalte deine Einnahmen neben deinen Rechnungen im Blick
+• Dunkelmodus
+
+DUES PREMIUM
+• Unbegrenzt aktive und archivierte Rechnungen (kostenlos: bis zu 5 aktive)
+• Ausgabenanalyse nach Kategorie und Monat
+• Export deiner Rechnungen als CSV, JSON oder PDF
+• KI-Assistent: Frag nach deinen Rechnungen. Läuft privat auf deinem iPhone, auf Geräten mit Apple Intelligence
+Monats- oder Jahresabo, mit kostenlosem Probezeitraum für neue Abonnenten.
+
+PRIVATSPHÄRE VON ANFANG AN
+• Nie ein Bank-Login: Du trägst deine Rechnungen selbst ein, und nichts wird aus deinen Konten gelesen
+• Keine Werbung. Wir verkaufen niemals deine Daten
+
+Fragen oder Ideen? Einstellungen → Support kontaktieren. Jede Nachricht wird gelesen.
+
+Abo: Dues Premium verlängert sich automatisch, wenn es nicht mindestens 24 Stunden vor Ende des aktuellen Zeitraums gekündigt wird. Die Zahlung wird deinem Apple-Account belastet. Verwalte oder kündige das Abo in den Einstellungen deines App Store-Accounts.
+Datenschutzrichtlinie: https://kisha1206.github.io/Dues-app/privacy/
+Nutzungsbedingungen: https://kisha1206.github.io/Dues-app/terms/

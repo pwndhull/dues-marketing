@@ -1,0 +1,6 @@
+• Dues spricht jetzt 7 Sprachen: Deutsch, Englisch, Spanisch, Französisch, Portugiesisch, Arabisch und Hindi. Jederzeit in den Einstellungen änderbar
+• Dues sagt dir jetzt, wenn etwas nicht gespeichert wurde, statt still zu scheitern
+• Beträge mit Komma (z. B. 12,50) werden jetzt richtig gespeichert
+• Einnahmen lassen sich wieder bearbeiten und löschen: Eintrag antippen oder gedrückt halten
+• Eine klarere Premium-Seite und „Einem Freund empfehlen“ in den Einstellungen
+• Fehlerbehebungen und schnellere Abläufe

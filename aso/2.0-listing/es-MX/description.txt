@@ -1,0 +1,48 @@
+No vuelvas a olvidar una fecha de pago.
+
+Dues reúne todas tus facturas en un solo lugar y te avisa antes de cada vencimiento, para que se acaben los recargos y los "se me olvidó". Agrega una factura en segundos, escribiendo o con la voz, y Dues se encarga de los recordatorios.
+
+RECORDATORIOS ANTES DE CADA FACTURA
+• Elige con cuántos días de anticipación y a qué hora
+• Ve de un vistazo las facturas próximas, vencidas y pagadas
+• Marca una factura como pagada con un toque
+
+FACTURAS RECURRENTES, RESUELTAS
+• Semanal, quincenal, mensual o anual
+• Marca este mes como pagado y la factura del mes siguiente ya está lista
+
+AGREGA FACTURAS CON LA VOZ
+Dicta una factura, por ejemplo "Luz, 120 pesos", y Dues anota el importe. Revisa el nombre, la fecha y la categoría antes de guardar.
+
+DIVIDE FACTURAS Y COMPARTE EL HOGAR
+• Divide una factura con amigos, compañeros de cuarto o familia
+• Plan Familiar (suscripción aparte): comparte facturas con hasta 5 personas de tu hogar y todos ven los cambios al instante
+
+WIDGETS Y ACCESOS RÁPIDOS
+• Próximas facturas en tu pantalla de inicio y de bloqueo
+• Agrega una factura desde el widget, Siri o el Centro de control (iOS 18 o posterior)
+
+ORGANÍZATE A TU MANERA
+• Categorías: servicios, vivienda, comida, transporte, salud, entretenimiento, estilo de vida, tecnología y otras
+• 20 monedas
+• Usa la app en español, inglés, francés, alemán, portugués, árabe o hindi
+• Busca, filtra, ordena y archiva
+• Registra tus ingresos junto a tus facturas
+• Modo oscuro
+
+DUES PREMIUM
+• Facturas activas y archivadas ilimitadas (gratis: hasta 5 activas)
+• Estadísticas de gastos por categoría y por mes
+• Exporta tus facturas en CSV, JSON o PDF
+• Asistente con IA: pregunta sobre tus facturas. Funciona de forma privada en tu iPhone, en dispositivos con Apple Intelligence
+Suscripción mensual o anual, con prueba gratuita para nuevos suscriptores.
+
+PRIVACIDAD DE SERIE
+• Nunca te pedimos acceso a tu banco: tú agregas tus facturas y no leemos nada de tus cuentas
+• Sin anuncios. Nunca vendemos tus datos
+
+¿Preguntas o ideas? Ajustes → Contactar con soporte. Leemos todos los mensajes.
+
+Suscripción: Dues Premium se renueva automáticamente salvo que la canceles al menos 24 horas antes del final del periodo actual. El pago se carga a tu cuenta de Apple. Gestiona o cancela la suscripción en los ajustes de tu cuenta del App Store.
+Política de privacidad: https://kisha1206.github.io/Dues-app/privacy/
+Términos de uso: https://kisha1206.github.io/Dues-app/terms/
