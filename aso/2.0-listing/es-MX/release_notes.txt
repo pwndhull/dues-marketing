@@ -1,0 +1,6 @@
+• Dues ahora habla 7 idiomas: español, inglés, francés, alemán, portugués, árabe e hindi. Cámbialo cuando quieras en Ajustes
+• Dues ahora te avisa si algo no se guardó, en lugar de fallar en silencio
+• Los importes con coma (como 12,50) ahora se guardan bien
+• Los ingresos se pueden volver a editar y eliminar: toca un ingreso o mantenlo presionado
+• Una página Premium más clara y la opción Recomendar a un amigo en Ajustes
+• Correcciones de errores y mejoras de velocidad

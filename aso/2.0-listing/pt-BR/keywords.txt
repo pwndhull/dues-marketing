@@ -1,0 +1,1 @@
+boleto,fatura,pagamento,orçamento,despesa,dividir,aluguel,assinatura,calendário,organizador,dívida

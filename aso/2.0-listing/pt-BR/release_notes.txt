@@ -1,0 +1,6 @@
+• O Dues agora fala 7 idiomas: português, inglês, espanhol, francês, alemão, árabe e hindi. Mude quando quiser em Ajustes
+• O Dues agora avisa se algo não foi salvo, em vez de falhar em silêncio
+• Valores com vírgula (como 12,50) agora são salvos corretamente
+• As receitas voltaram a poder ser editadas e apagadas: toque em uma receita ou mantenha pressionado
+• Uma página Premium mais clara e a opção Indicar para um amigo em Ajustes
+• Correções de bugs e melhorias de velocidade

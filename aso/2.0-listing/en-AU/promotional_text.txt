@@ -1,0 +1,1 @@
+New in 2.0: Dues now tells you if something didn't save. Add rent, rego, power and phone once, in A$, and get a reminder before every due date.

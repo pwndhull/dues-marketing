@@ -1,0 +1,1 @@
+recibo,cuentas,pago,vencimiento,presupuesto,gasto,dividir,renta,luz,suscripción,calendario,deuda

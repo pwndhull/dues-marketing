@@ -1,0 +1,1 @@
+New in 2.0: use Dues in 7 languages, and Dues now tells you if something didn't save. Add your bills once and get a reminder before every due date.

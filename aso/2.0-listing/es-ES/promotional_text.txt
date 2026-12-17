@@ -1,0 +1,1 @@
+Novedad en 2.0: Dues en español y otros 6 idiomas, y ahora te avisa si algo no se guardó. Agrega tus facturas una vez y recibe un aviso antes de cada vencimiento.

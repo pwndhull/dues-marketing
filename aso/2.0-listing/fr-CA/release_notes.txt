@@ -1,0 +1,6 @@
+• Dues parle maintenant 7 langues : français, anglais, espagnol, allemand, portugais, arabe et hindi. Changez-la à tout moment dans les Réglages
+• Dues vous prévient maintenant si quelque chose n'a pas été enregistré, au lieu d'échouer en silence
+• Les montants avec une virgule (comme 12,50) s'enregistrent correctement
+• Les revenus peuvent à nouveau être modifiés et supprimés : touchez un revenu, ou maintenez le doigt dessus
+• Une page Premium plus claire, et l'option Recommander à un ami dans les Réglages
+• Corrections de bugs et gains de rapidité

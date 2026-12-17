@@ -1,0 +1,48 @@
+Nunca mais perca um vencimento.
+
+O Dues reúne todas as suas contas em um só lugar e avisa antes de cada vencimento, para acabar com juros, multas e o "esqueci". Cadastre uma conta em segundos, digitando ou por voz, e o Dues cuida dos lembretes.
+
+LEMBRETES ANTES DE CADA CONTA
+• Escolha com quantos dias de antecedência e em qual horário
+• Veja as contas a vencer, vencidas e pagas de relance
+• Marque uma conta como paga com um toque
+
+CONTAS RECORRENTES, RESOLVIDAS
+• Semanal, quinzenal, mensal ou anual
+• Marque este mês como pago e a conta do próximo mês já está pronta
+
+CADASTRE CONTAS POR VOZ
+Dite uma conta, por exemplo "Luz, 120 reais", e o Dues preenche o valor. Confira o nome, a data e a categoria antes de salvar.
+
+DIVIDA CONTAS E COMPARTILHE A CASA
+• Divida uma conta com amigos, colegas de casa ou a família
+• Plano Família (assinatura à parte): compartilhe as contas com até 5 pessoas da sua casa, e todos veem as mudanças em tempo real
+
+WIDGETS E ATALHOS
+• Próximas contas na Tela de Início e na Tela Bloqueada
+• Cadastre uma conta pelo widget, pela Siri ou pela Central de Controle (iOS 18 ou posterior)
+
+ORGANIZE DO SEU JEITO
+• Categorias: serviços, moradia, alimentação, transporte, saúde, lazer, estilo de vida, tecnologia e outros
+• 20 moedas, incluindo o real
+• Use o app em português, inglês, espanhol, francês, alemão, árabe ou hindi
+• Busque, filtre, ordene e arquive
+• Acompanhe suas receitas junto com as contas
+• Modo escuro
+
+DUES PREMIUM
+• Contas ativas e arquivadas ilimitadas (grátis: até 5 ativas)
+• Análise de gastos por categoria e por mês
+• Exporte suas contas em CSV, JSON ou PDF
+• Assistente com IA: pergunte sobre suas contas. Funciona de forma privada no seu iPhone, em aparelhos com Apple Intelligence
+Assinatura mensal ou anual, com teste grátis para novos assinantes.
+
+PRIVACIDADE EM PRIMEIRO LUGAR
+• Nunca pedimos login do banco: você cadastra suas contas e nada é lido das suas contas bancárias
+• Sem anúncios. Nunca vendemos seus dados
+
+Dúvidas ou ideias? Ajustes → Falar com o suporte. Todas as mensagens são lidas.
+
+Assinatura: o Dues Premium é renovado automaticamente, a menos que seja cancelado pelo menos 24 horas antes do fim do período atual. O pagamento é cobrado na sua conta Apple. Gerencie ou cancele nos ajustes da sua conta da App Store.
+Política de Privacidade: https://kisha1206.github.io/Dues-app/privacy/
+Termos de Uso: https://kisha1206.github.io/Dues-app/terms/

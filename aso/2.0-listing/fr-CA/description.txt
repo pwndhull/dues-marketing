@@ -1,0 +1,48 @@
+Ne ratez plus jamais une échéance.
+
+Dues réunit toutes vos factures au même endroit et vous prévient avant chaque échéance : fini les frais de retard et les « j'ai oublié ». Ajoutez une facture en quelques secondes, au clavier ou à la voix, et Dues s'occupe des rappels.
+
+UN RAPPEL AVANT CHAQUE FACTURE
+• Choisissez combien de jours avant, et à quelle heure
+• Voyez d'un coup d'œil les factures à venir, en retard et payées
+• Marquez une facture comme payée d'un simple toucher
+
+FACTURES RÉCURRENTES, GÉRÉES
+• Hebdomadaire, toutes les deux semaines, mensuelle ou annuelle
+• Marquez ce mois comme payé et la facture du mois suivant est prête
+
+AJOUTEZ VOS FACTURES À LA VOIX
+Dictez une facture, par exemple « Hydro, 120 dollars », et Dues saisit le montant. Vérifiez le nom, la date et la catégorie avant d'enregistrer.
+
+PARTAGEZ FACTURES ET FOYER
+• Partagez une facture avec des amis, colocs ou la famille
+• Forfait Famille (abonnement séparé) : partagez les factures avec jusqu'à 5 personnes de votre foyer, et tout le monde voit les mises à jour en temps réel
+
+WIDGETS ET ACTIONS RAPIDES
+• Les prochaines factures sur l'écran d'accueil et l'écran verrouillé
+• Ajoutez une facture depuis le widget, Siri ou le centre de contrôle (iOS 18 et versions ultérieures)
+
+ORGANISÉ À VOTRE FAÇON
+• Catégories : services, logement, alimentation, transport, santé, loisirs, style de vie, tech et autres
+• 20 devises
+• L'app en français, anglais, espagnol, allemand, portugais, arabe ou hindi
+• Recherche, filtres, tri et archives
+• Suivez vos revenus à côté de vos factures
+• Mode sombre
+
+DUES PREMIUM
+• Factures actives et archivées illimitées (gratuit : jusqu'à 5 actives)
+• Analyse des dépenses par catégorie et par mois
+• Export de vos factures en CSV, JSON ou PDF
+• Assistant IA : posez vos questions sur vos factures. Fonctionne en privé sur votre iPhone, sur les appareils compatibles avec Apple Intelligence
+Abonnement mensuel ou annuel, avec essai gratuit pour les nouveaux abonnés.
+
+CONFIDENTIEL PAR NATURE
+• Jamais de connexion bancaire : vous ajoutez vos factures, rien n'est lu dans vos comptes
+• Aucune publicité. Nous ne vendons jamais vos données
+
+Une question, une idée ? Réglages → Contacter l'assistance. Chaque message est lu.
+
+Abonnement : Dues Premium se renouvelle automatiquement sauf résiliation au moins 24 heures avant la fin de la période en cours. Le paiement est débité de votre compte Apple. Gérez ou résiliez l'abonnement dans les réglages de votre compte App Store.
+Politique de confidentialité : https://kisha1206.github.io/Dues-app/privacy/
+Conditions d'utilisation : https://kisha1206.github.io/Dues-app/terms/
